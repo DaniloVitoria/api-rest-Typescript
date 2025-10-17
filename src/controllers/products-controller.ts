@@ -50,6 +50,7 @@ class ProductsController {
     })
     //PAssa o request.body para fazer a conversão e validar
     
+    
     const { name, price} = bodySchema.parse(request.body)
 
 

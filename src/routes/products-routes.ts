@@ -21,4 +21,6 @@ productsRoutes.post("/", myMiddleware, productsController.create)
 
 
 
+
+
 export { productsRoutes }
